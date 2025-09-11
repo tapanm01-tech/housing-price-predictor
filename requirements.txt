@@ -1,0 +1,19 @@
+# Core Data Science
+pandas
+numpy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Advanced ML
+xgboost
+lightgbm
+
+# Web App Deployment
+streamlit
+
+# Utilities
+jupyter
