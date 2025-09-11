@@ -40,6 +40,7 @@ housing-price-predictor/
 
   * [San Francisco Housing Permits](https://data.sfgov.org/Housing-and-Buildings/Building-Permits/i98e-djp9)
   * [Zillow Housing Research Data](https://www.zillow.com/research/data/)
+  * [US Zip Code Database](https://simplemaps.com/data/us-zips)
 
 Features may include:
 
